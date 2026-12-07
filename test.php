@@ -1,6 +1,6 @@
 <?php
 
-$name="Mayur";
+$name = "Mayur";
 $unusedVariable = 100;
 
 function calculateTotal($a,$b){
